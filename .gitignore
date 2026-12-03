@@ -1,0 +1,21 @@
+# raw data (obtain from original sources)
+cssrs/
+mentalchat16k/
+clinc_plus/
+public_extra/
+data/*
+!data/README.md
+# generated outputs / caches / models
+outputs/
+pipeline_v7/
+*.safetensors
+*.bin
+*.pt
+llm_cache.json
+*_cache.json
+chat_log.csv
+# misc
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
+.env

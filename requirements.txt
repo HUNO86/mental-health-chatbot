@@ -1,0 +1,14 @@
+# Tested on Google Colab (Python 3, GPU). Ollama is installed by Cell 0.
+torch
+transformers
+accelerate
+sentence-transformers
+datasets
+scikit-learn
+scipy
+pandas
+numpy
+pyarrow
+openpyxl
+requests
+ipywidgets

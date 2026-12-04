@@ -66,7 +66,7 @@ Raw datasets are **not** redistributed in this repository; please obtain them fr
 2. Open `notebooks/main_pipeline.ipynb` in Colab and run all cells in order.
    * Cell 0 installs Ollama and pulls `llama3.2:3b` (used only as a data filter); the chat / Stage-2 model `qwen2.5:7b` is pulled later.
    * Outputs (caches, fine-tuned models, CSVs) are written to `BASE_DIR/outputs/`.
-3. Comments and printed messages in the notebook are in Vietnamese.
+3. Printed messages in the notebook are in Vietnamese.
 
 ## Reproducibility note
 
